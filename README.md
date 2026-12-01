@@ -26,3 +26,5 @@
 ## 参考
 
 该列表原始来源于 [awesome-web-scraping](https://github.com/lorien/awesome-web-scraping)。
+
+- [GMapsScraper](https://github.com/gmapsscraper/gmapsscraper) - Google Maps scraper with Chrome extension, SDKs and MCP. [gmapsscraper.io](https://gmapsscraper.io)
