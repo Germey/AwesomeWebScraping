@@ -28,3 +28,4 @@
 - [Zyte(Scrapinghub)](https://www.zyte.com/) - Web 数据提取服务和平台，也是 Scrapy 的主要维护者。
 - [ProxiesAPI](https://proxiesapi.com/) - 具有自动重试、验证码处理和 JavaScript 渲染的旋转代理 API。
 - [ZenRows](https://www.zenrows.com/) - Web Scraping API 和代理服务器，可绕过任何反机器人解决方案，同时提供 JavaScript 渲染、旋转代理和地理定位。
+- [AI Web Markdown Lead Extractor](https://apify.com/epistemedeus/ai-web-markdown-lead-extractor) - 把公开网页存成 Markdown，并提取邮箱、JSON-LD 和页面线索。每成功保存一页 0.0015 美元，空跑不收费。
