@@ -28,3 +28,4 @@
 - [Zyte(Scrapinghub)](https://www.zyte.com/) - Web 数据提取服务和平台，也是 Scrapy 的主要维护者。
 - [ProxiesAPI](https://proxiesapi.com/) - 具有自动重试、验证码处理和 JavaScript 渲染的旋转代理 API。
 - [ZenRows](https://www.zenrows.com/) - Web Scraping API 和代理服务器，可绕过任何反机器人解决方案，同时提供 JavaScript 渲染、旋转代理和地理定位。
+- [Grip (gripui)](https://gripui.com/docs) - 本地浏览器自动化 CLI 与 stdio MCP 服务（`com.gripui/grip`），通过 CDP 驱动本地 Chrome 或通过 WebDriver BiDi 驱动 Firefox，提供结构化页面状态（`gripui hud`）与编号操作引用（`gripui do <n>`），支持中途人工接管处理登录、2FA 和验证码。商业付费软件（Solo Dev $129/年，Pro Runner $499/年，无免费版）。
