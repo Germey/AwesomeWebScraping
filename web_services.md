@@ -5,6 +5,7 @@
 - [Dataflow kit](https://dataflowkit.com) - 使用简单的点击式工具包将网站数据转换为结构化数据。
 - [Crawlbase](https://crawlbase.com/) - 提供 JavaScript 渲染、反机器人处理和地理路由的网页抓取 API。
 - [ProxyClaw](https://proxyclaw.ai) - 住宅代理SDK，支持AI代理，2M+ IP，195+国家，反检测绕过，地理定位。`pip install iploop-sdk`
+- [FlashIP](https://www.flaship.com/) - 全球静态住宅/机房与动态住宅/移动代理网络，195+ 国家，90M+ 真实独享 IP，99.9% 在线率。
 - [ScraperAPI](https://www.scraperapi.com) - 管理代理的服务和无头浏览器，暴露一个 API 端点来抓取任何 url。
 - [import.io](https://import.io/)
 - [ScraperWiki](https://scraperwiki.com/about)
