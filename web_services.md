@@ -24,6 +24,7 @@
 - [SearchApi](https://www.searchapi.io/) - 实时 Google 及其他搜索引擎结果 API。
 - [SerpApi](https://serpapi.com/) - 访问搜索引擎结构化搜索结果的实时 API。
 - [ScrapingAnt](https://scrapingant.com/) - 具有数千个住宅代理和无头 Chrome 集群的 Web Scraping API。
+- [Groundsocial](https://groundsocial.dev) - 社交数据 API 和 MCP 服务器：以 JSON 返回 Reddit、X、TikTok、YouTube、微博、小红书、抖音等 80 多个平台的公开帖子、评论、用户资料和搜索结果。
 - [Xquik](https://xquik.com) - X 数据 API，提供搜索、帖子、用户资料、关注者、媒体、监控和 Webhook。Not affiliated with X Corp.
 - [Zyte(Scrapinghub)](https://www.zyte.com/) - Web 数据提取服务和平台，也是 Scrapy 的主要维护者。
 - [ProxiesAPI](https://proxiesapi.com/) - 具有自动重试、验证码处理和 JavaScript 渲染的旋转代理 API。
