@@ -38,6 +38,7 @@
 - [dataflowkit](https://github.com/slotix/dataflowkit) - 数据流工具包 - 从网站中提取结构化数据。
 - [ferret](https://github.com/MontFerret/ferret) - 具有声明性查询语言的网络抓取工具。
 - [crawlab](https://github.com/crawlab-team/crawlab) - 功能强大的爬虫框架。
+- [magpie](https://github.com/motherlodelab/magpie) - 快速的单二进制网页抓取命令行工具：抓取页面、清理样板并输出干净的 Markdown 或结构化 JSON，内置 MCP 服务器。
 
 ## HTML/XML
 
